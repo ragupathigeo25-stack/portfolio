@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ragupathi R | GIS Analyst</title>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Overpass:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dark.css">
+</head>
+<body>
+  <nav>
+    <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+    <a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+  </nav>
+
+  <!-- TOP SECTION -->
+  <header id="home">
+    <canvas id="cloud" aria-hidden="true"></canvas>
+    <div class="hero">
+      <div>
+        <h1 id="name"></h1>
+        <p id="headline"></p>
+        <a class="btn" href="#projects">View projects</a>
+        <a class="btn outline" id="resume" download>Download resume</a>
+      </div>
+      <div class="photo"><span id="initials"></span><img id="photo" alt="Profile photo"></div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about"><h2>About me</h2><p id="about-text"></p></section>
+    <section id="skills"><h2>Skill layers</h2><p>Tick or untick a layer.</p><div id="toggles"></div><div id="skill-list" class="grid"></div></section>
+    <section id="experience"><h2>Experience</h2><div id="jobs" class="route"></div></section>
+    <section id="education"><h2>Education</h2><div id="schools" class="route"></div></section>
+    <section id="projects"><h2>Projects</h2><div id="project-list" class="grid"></div></section>
+    <section id="services"><h2>Freelance services</h2><div id="service-list" class="grid"></div></section>
+    <section id="activities"><h2>Activities</h2><div id="activity-list"></div></section>
+    <section id="contact"><h2>Contact</h2><p id="contact-links"></p></section>
+  </main>
+
+  <!-- Data files first, main.js last -->
+  <script src="js/data/profile.js"></script>
+  <script src="js/data/skills.js"></script>
+  <script src="js/data/experience.js"></script>
+  <script src="js/data/education.js"></script>
+  <script src="js/data/projects.js"></script>
+  <script src="js/data/services.js"></script>
+  <script src="js/data/activities.js"></script>
+  <script src="js/data/contact.js"></script>
+  <script src="js/main.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+  <script src="js/data/places.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/data/certificates.js"></script>
+  <script src="js/certificate-section.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/three-d.js"></script>
+  <script src="js/more-effects.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+/* DARK SURVEY THEME. To go back to the light look, remove its link line in index.html */
+:root { --bg:#0F1F2E; --ink:#E8EEF0; --green:#5FD0A0; --brown:#E0B27A; --red:#FF8A75; }
+
+/* Background that stays still behind every section */
+body::before { content:""; position:fixed; inset:0; z-index:-1;
+  background:url("../assets/images/background-dark.jpg") center/cover; }
+header { background-image:none; }
+
+.card, .photo { background:#16303F; }
+.btn { color:#0F1F2E; }
+.outline { color:var(--green); }
+canvas { opacity:.8; filter:brightness(1.5); }
