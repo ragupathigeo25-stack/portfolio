@@ -59,3 +59,7 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline:3px solid v
   #headline { margin-inline:auto; }
   html body section { padding:40px 0; }
 }
+/* Contact section on the left */
+#contact { text-align:left; }
+#contact-links { display:flex; flex-wrap:wrap; justify-content:flex-start; gap:14px; font-size:0; }
+#contact-links a { font-size:18px; margin:0; }
